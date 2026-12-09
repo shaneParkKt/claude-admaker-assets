@@ -5,7 +5,7 @@ admaker 스킬(비공개 저장소)이 공개 URL로 참조하는 파일만 모�
 | 폴더 | 내용 | 참조하는 곳 |
 |---|---|---|
 | `fonts/` | 공개 CDN이 없는 폰트 사본 + 각 라이선스 파일 | 스킬 `references/fonts.json`의 `url` (렌더 하니스) — `https://cdn.jsdelivr.net/gh/shaneParkKt/claude-admaker-assets@main/fonts/<파일명>` |
-| `gallery/previews/` | 예시 갤러리 미리보기 webp | 스킬 `gallery/data/ads.json`의 `preview_url` (앱 MCP 갤러리) — `https://raw.githubusercontent.com/shaneParkKt/claude-admaker-assets/main/gallery/previews/<slug>.webp` |
+| `gallery/previews/` | 예시 갤러리 미리보기 webp | 스킬 `gallery/data/ads.json`의 `preview_url`, 모션 방향 미리보기 `direction-<id>.webp`(`references/motion-directions.md` 미리보기 줄, 기획안 카드 썸네일) (앱 MCP 갤러리) — `https://raw.githubusercontent.com/shaneParkKt/claude-admaker-assets/main/gallery/previews/<slug>.webp` |
 | `samples/` | 샘플 렌더 결과(gif·png·jpg) | 스킬 `gallery/prompts/*.md` 미리보기 링크 |
 | `models/` | 3D 모델 GLB 60개(코드 20 + Poly Haven CC0 실사 40) + `models.json` + 미리보기 | 참고·다운로드용 (스킬·앱에는 같은 파일이 들어 있음) |
 
